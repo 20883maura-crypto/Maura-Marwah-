@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kaylaa Salsabila | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Nunito+Sans:wght@400;600;700&amp;family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#005cb9",
+                    "surface-container-high": "#e8e8e8",
+                    "inverse-on-surface": "#f1f1f1",
+                    "primary-fixed": "#d7e3ff",
+                    "on-secondary-fixed-variant": "#324a54",
+                    "on-secondary-fixed": "#041e27",
+                    "on-surface": "#1a1c1c",
+                    "tertiary": "#396451",
+                    "secondary-fixed": "#cde7f2",
+                    "surface-dim": "#dadada",
+                    "tertiary-fixed-dim": "#a2d1b8",
+                    "on-primary-fixed-variant": "#00458e",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#aac7ff",
+                    "on-secondary-container": "#4e6670",
+                    "surface-variant": "#e2e2e2",
+                    "on-tertiary-container": "#f5fff7",
+                    "primary-container": "#0072e2",
+                    "on-tertiary-fixed-variant": "#234f3c",
+                    "inverse-surface": "#2f3131",
+                    "outline": "#717785",
+                    "on-error-container": "#93000a",
+                    "surface-container-low": "#f3f3f3",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#cae4f0",
+                    "surface-container": "#eeeeee",
+                    "on-tertiary-fixed": "#002114",
+                    "tertiary-fixed": "#beedd4",
+                    "surface-bright": "#f9f9f9",
+                    "secondary": "#4a626c",
+                    "on-tertiary": "#ffffff",
+                    "background": "#f9f9f9",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-container-lowest": "#ffffff",
+                    "surface": "#f9f9f9",
+                    "on-surface-variant": "#414753",
+                    "primary": "#005ab5",
+                    "tertiary-container": "#527e69",
+                    "secondary-fixed-dim": "#b1cbd6",
+                    "error": "#ba1a1a",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#c1c6d6",
+                    "primary-fixed-dim": "#aac7ff",
+                    "on-primary-container": "#fefcff",
+                    "on-background": "#1a1c1c",
+                    "on-primary-fixed": "#001b3e",
+                    "on-error": "#ffffff",
+                    "medical-blue": "#3A8DFF",
+                    "mint-green": "#CFFFE5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap-desktop": "120px",
+                    "gutter": "24px",
+                    "container-max-width": "1140px",
+                    "section-gap-mobile": "64px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Poppins", "Plus Jakarta Sans"],
+                    "headline-md": ["Poppins", "Plus Jakarta Sans"],
+                    "body-md": ["Nunito Sans"],
+                    "headline-md-mobile": ["Poppins", "Plus Jakarta Sans"],
+                    "display-lg-mobile": ["Poppins", "Plus Jakarta Sans"],
+                    "title-sm": ["Poppins", "Plus Jakarta Sans"],
+                    "body-lg": ["Nunito Sans"],
+                    "label-caps": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .medical-grid {
+            background-image: radial-gradient(#3A8DFF10 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(244, 244, 244, 1);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface selection:bg-medical-blue/20">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md shadow-sm transition-all duration-300 ease-in-out">
+<div class="max-w-container-max-width mx-auto flex justify-between items-center px-gutter h-20">
+<span class="font-display-lg text-title-sm text-primary tracking-tight">Kaylaa Salsabila</span>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-secondary hover:text-primary transition-colors font-semibold" href="#about">About</a>
+<a class="text-secondary hover:text-primary transition-colors font-semibold" href="#skills">Skills</a>
+<a class="text-secondary hover:text-primary transition-colors font-semibold" href="#journey">Journey</a>
+<a class="text-secondary hover:text-primary transition-colors font-semibold" href="#gallery">Gallery</a>
+<a class="text-secondary hover:text-primary transition-colors font-semibold" href="#contact">Contact</a>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-bold transition-all duration-300 ease-in-out hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
+                    Hire Me
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center pt-20 overflow-hidden medical-grid">
+<div class="absolute inset-0 z-0 pointer-events-none opacity-20">
+<div class="absolute top-1/4 right-1/4 w-96 h-96 bg-medical-blue/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-1/4 left-1/4 w-96 h-96 bg-mint-green/20 rounded-full blur-3xl"></div>
+</div>
+<div class="max-w-container-max-width mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 bg-medical-blue/10 text-medical-blue rounded-full">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="font-label-caps uppercase tracking-widest text-[10px]">Future Healthcare Professional</span>
+</div>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface leading-tight">
+                    Kaylaa Salsabila
+                </h1>
+<p class="font-body-lg text-secondary max-w-lg leading-relaxed">
+                    Calon Perawat yang terus belajar, berkembang, dan siap membantu sesama dengan dedikasi dan kasih sayang.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="px-8 py-4 bg-medical-blue text-white rounded-xl font-bold transition-all hover:shadow-xl hover:shadow-medical-blue/30 active:scale-95" href="#about">
+                        Tentang Saya
+                    </a>
+<a class="px-8 py-4 bg-secondary-container text-medical-blue rounded-xl font-bold transition-all hover:bg-medical-blue/10 active:scale-95" href="#journey">
+                        Lihat Portofolio
+                    </a>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-medical-blue to-mint-green rounded-[2.5rem] opacity-20 blur-2xl group-hover:opacity-30 transition-opacity"></div>
+<div class="relative bg-white p-4 rounded-[2.5rem] shadow-2xl overflow-hidden border border-surface-variant">
+<img class="w-full aspect-square object-cover rounded-[2rem]" data-alt="A professional and warm portrait of a young student with a friendly expression, set against a clean, bright medical office background with soft bokeh. The lighting is high-key and airy, incorporating subtle clinical grace aesthetics with soft blue and white tones. Professional photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDajWZP0oBpPpJoG-cOgUnH_iluenSaTM6ph7rnBuw83Gkr_ndcwvvJpNbSy0WWWCr9QxxyD-7HzDQvuW6Z0Q4Kh15qPpPrMq5zLfqMJy8y2XXDFs0GEeqUeElaZkqpWFCyQlm6bv6_abAtJjW01tZQa2fnIfwN1xY_qe1IooMGr_Zf2BA5_bs-x9m0TlQcTmmYtPZZyxBW7ev3UonGyrq1EO6OD7eEW-UsgT96gu9ZPmiCtewQl89j5LAQZ1DbW91UGr3Hrj-UOhs"/>
+<div class="absolute bottom-8 left-8 right-8 p-6 glass-card rounded-2xl shadow-lg flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-medical-blue flex items-center justify-center text-white">
+<span class="material-symbols-outlined">pulse_alert</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Health &amp; Care</p>
+<p class="text-xs text-secondary italic">"Compassion is my fuel."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Tentang Saya & Visi -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-white reveal" id="about">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-5 space-y-6">
+<h2 class="font-display-lg text-headline-md text-medical-blue">Tentang Saya</h2>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                        Halo, saya Kaylaa Salsabila. Saat ini saya masih duduk di bangku SMA dan memiliki cita-cita menjadi seorang perawat yang profesional, peduli, dan bermanfaat bagi banyak orang.
+                    </p>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                        Saya percaya bahwa menjadi perawat bukan hanya soal mengobati fisik, tapi juga menyembuhkan jiwa melalui empati dan dedikasi.
+                    </p>
+</div>
+<div class="md:col-span-1 hidden md:flex justify-center">
+<div class="w-[1px] h-full bg-outline-variant opacity-30"></div>
+</div>
+<div class="md:col-span-6">
+<div class="p-8 rounded-[2rem] bg-gradient-to-br from-white to-surface-container-low border border-surface-variant shadow-sm relative overflow-hidden">
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl text-medical-blue/5">volunteer_activism</span>
+<h3 class="font-display-lg text-title-sm text-tertiary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-medical-blue">visibility</span>
+                            Visi Saya
+                        </h3>
+<p class="font-display-lg text-headline-md-mobile md:text-headline-md text-on-surface leading-tight italic">
+                            "Menjadi seorang perawat yang profesional, penuh empati, dan sukses dalam memberikan pelayanan kesehatan yang terbaik bagi masyarakat."
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section (Bento Grid) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-bright reveal" id="skills">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-display-lg text-headline-md text-on-surface">Keahlian &amp; Kompetensi</h2>
+<p class="text-secondary max-w-2xl mx-auto">Perpaduan antara kemampuan teknis digital dan keterampilan interpersonal yang esensial di dunia medis.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6">
+<!-- Digital Skills -->
+<div class="md:col-span-2 p-8 bg-white border border-surface-variant rounded-3xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="flex justify-between items-start mb-6">
+<div class="p-3 bg-medical-blue/10 rounded-xl text-medical-blue">
+<span class="material-symbols-outlined">code</span>
+</div>
+<span class="text-xs font-bold text-outline uppercase tracking-widest">Web Development</span>
+</div>
+<h4 class="font-display-lg text-title-sm mb-4">HTML &amp; CSS</h4>
+<div class="space-y-4">
+<div class="w-full h-2 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-medical-blue to-mint-green w-[65%]"></div>
+</div>
+<p class="text-sm text-secondary">Membangun fondasi digital dengan struktur yang bersih.</p>
+</div>
+</div>
+<!-- Office Skills -->
+<div class="p-8 bg-white border border-surface-variant rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+<div class="p-3 bg-tertiary/10 rounded-xl text-tertiary w-fit mb-6">
+<span class="material-symbols-outlined">description</span>
+</div>
+<h4 class="font-display-lg text-title-sm mb-2">Office</h4>
+<p class="text-sm text-secondary">Word &amp; PowerPoint</p>
+</div>
+<div class="p-8 bg-white border border-surface-variant rounded-3xl shadow-sm hover:shadow-md transition-shadow">
+<div class="p-3 bg-secondary/10 rounded-xl text-secondary w-fit mb-6">
+<span class="material-symbols-outlined">forum</span>
+</div>
+<h4 class="font-display-lg text-title-sm mb-2">Soft Skills</h4>
+<p class="text-sm text-secondary">Public Speaking</p>
+</div>
+<!-- Interpersonal Skills -->
+<div class="md:col-span-2 p-8 bg-medical-blue text-white rounded-3xl shadow-lg relative overflow-hidden">
+<span class="material-symbols-outlined absolute -right-8 -top-8 text-[12rem] opacity-10">groups</span>
+<h4 class="font-display-lg text-headline-md-mobile mb-4">Interpersonal Strength</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-full text-sm font-semibold">Communication</span>
+<span class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-full text-sm font-semibold">Teamwork</span>
+<span class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-full text-sm font-semibold">Problem Solving</span>
+<span class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-full text-sm font-semibold">Patient Care</span>
+</div>
+</div>
+<div class="md:col-span-2 p-8 bg-mint-green/20 border border-mint-green/30 rounded-3xl flex items-center gap-6">
+<div class="flex-shrink-0 w-16 h-16 bg-white rounded-full flex items-center justify-center text-tertiary shadow-sm">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Growth Mindset</h4>
+<p class="text-sm text-on-surface-variant">Selalu terbuka untuk mempelajari hal baru dan beradaptasi dengan teknologi medis masa depan.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Perjalanan Belajar (Horizontal Slider) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-white overflow-hidden reveal" id="journey">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<h2 class="font-display-lg text-headline-md text-on-surface mb-12">Perjalanan Belajar HTML &amp; CSS</h2>
+<div class="relative">
+<div class="flex gap-8 overflow-x-auto pb-12 snap-x no-scrollbar scroll-smooth" id="journey-slider">
+<!-- Step 1 -->
+<div class="min-w-[300px] md:min-w-[400px] snap-center">
+<div class="bg-surface-container-low rounded-[2rem] overflow-hidden border border-surface-variant h-full">
+<img class="w-full aspect-video object-cover" data-alt="A high-quality minimalist UI screenshot of a code editor showing basic HTML boilerplate code. The theme is a clean light-mode editor with soft blue syntax highlighting. The setting is bright and professional, emphasizing an organized learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzMILHVlWHZcJiATgDGhBkU3_H0AYbYucspD8xP1DZdEPqVNBkzjcPETv2IlDT44LoyyYJX1rxlbcoW2LzXkBzJy3GE4aCOFmRYCp6RPEkR8k5X3x3MfVJGkmfqfbtpJzhseKpUdEC70Rjj3bNXCz7YtCVuiUMjdXSvnA6eo0BPy8tLnE2ClcyZhwH8Fb5OrJHbbfT2yxeQ2N3YWRAtsx1XG7oYzy7sZTyP7I732K8crVyvrR4EUBnMDIt-AXPaEmmMksercz-nZQ"/>
+<div class="p-8 space-y-3">
+<span class="text-medical-blue font-bold text-xs uppercase">Step 01</span>
+<h4 class="font-display-lg text-title-sm">Belajar Struktur HTML</h4>
+<p class="text-secondary text-sm">Memahami dasar-dasar tag pembuka, isi, dan penutup untuk membangun kerangka website.</p>
+</div>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="min-w-[300px] md:min-w-[400px] snap-center">
+<div class="bg-surface-container-low rounded-[2rem] overflow-hidden border border-surface-variant h-full">
+<img class="w-full aspect-video object-cover" data-alt="Close-up shot of a modern laptop screen displaying web typography examples. The image highlights heading levels and paragraph spacing in a clean, minimalist design style. High-key lighting, bright clinical aesthetic with white and light blue tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAshWf83V_VHXwAcjQ78WOJLMmxJHdr-5TnmZJ6whHCspDeHz-uS6LHDvrz3eKBC6NwXPEiMbaCwzl2D2651dY3HJkvRja0z_hw7WwYhZ8pZh_8JOa8D0xFaB5-LfVneOjZlYfisKYsvl7inNp1D6LHekieE9iHhG2QX5udCN6mIcmN18103oPKDEn8moeQlSkngRxe4gR-HSI79r_RA4Gdc3O__z1dviP7TyV9UZdyW2yU5nKjDAO1mQdvABqB908YTOFKA3G218"/>
+<div class="p-8 space-y-3">
+<span class="text-medical-blue font-bold text-xs uppercase">Step 02</span>
+<h4 class="font-display-lg text-title-sm">Heading &amp; Paragraph</h4>
+<p class="text-secondary text-sm">Mengatur hierarki informasi menggunakan tag heading untuk kemudahan membaca.</p>
+</div>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="min-w-[300px] md:min-w-[400px] snap-center">
+<div class="bg-surface-container-low rounded-[2rem] overflow-hidden border border-surface-variant h-full">
+<img class="w-full aspect-video object-cover" data-alt="A creative workspace with a sleek laptop, a medical notebook, and a coffee cup on a clean white desk. The screen shows a CSS flexbox layout diagram with soft pastel colors. Calm, organized, and professional atmosphere for digital learning." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk1ODaczGoxwSUdy1NEQvIkI36--Uc9atmEan_y-wXNVu-E1yfYsbp_9TnyUB5-PIE-_UEtO1cg1u8bPmtSQTgeEXetsIdwG-r-m_rSdWvh9MpHRs3yzLRQ60OjPQ-JAzAUvP04dNSzs3E6fwXaFzVUfinmkHLlKYkwpvw-y4ZKywbj9ZSuG29tChw-BC1gjgE3cgMROz8kFP8tqX8qtW4LD2Q8k7upULfCoMs1kAiWaP_wp6iOGZ4WQ1jQ4ychTUWYh8a5RqS9MI"/>
+<div class="p-8 space-y-3">
+<span class="text-medical-blue font-bold text-xs uppercase">Step 03</span>
+<h4 class="font-display-lg text-title-sm">Styling dengan CSS</h4>
+<p class="text-secondary text-sm">Memberikan warna, tata letak, dan keindahan visual pada website agar lebih menarik.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Custom Navigation -->
+<div class="flex justify-end gap-4 mt-8">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-secondary hover:bg-medical-blue hover:text-white transition-all" onclick="document.getElementById('journey-slider').scrollBy({left: -400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center text-secondary hover:bg-medical-blue hover:text-white transition-all" onclick="document.getElementById('journey-slider').scrollBy({left: 400, behavior: 'smooth'})">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Motivasi (Quote) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-medical-blue/5 reveal">
+<div class="max-w-container-max-width mx-auto px-gutter text-center">
+<div class="max-w-4xl mx-auto space-y-8">
+<span class="material-symbols-outlined text-6xl text-medical-blue opacity-30">format_quote</span>
+<blockquote class="font-display-lg text-display-lg-mobile md:text-headline-md text-on-surface leading-tight">
+                    "Merawat dengan hati, belajar tanpa henti, dan terus berjuang meraih masa depan yang cerah."
+                </blockquote>
+<div class="w-16 h-1 bg-medical-blue mx-auto rounded-full"></div>
+<p class="font-bold text-medical-blue uppercase tracking-widest text-sm">Kaylaa Salsabila</p>
+</div>
+</div>
+</section>
+<!-- Galeri (Grid) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-white reveal" id="gallery">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<h2 class="font-display-lg text-headline-md text-on-surface mb-12 text-center">Galeri Aktivitas</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+<div class="group relative overflow-hidden rounded-2xl aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A focused young student studying with a medical textbook and a laptop in a bright, modern library. Soft natural light, minimalist setting, high-end lifestyle photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDopAyS96vj7Qo3eZRGBqEBkS9Z0-HMH8Kwr3B8SGsN0QtJcFB6L6CY-nxxTrd5hsW9Itzqb9khL1Y8hjmgP7IVGy0zAfNugh3t26-aHsTHBrCZ60v8ezVQGzJXLlbh3lMbsXzqSZHbd-OZ4TT0XvJjJGxPe7QqQUbUENhF9JxfaLIMmcYnD-DqK-TTVjxELmXjGcc2WyRCKLM5s6-1Eqcctv-pfEkH9Lg1KQHFH--m-4z090r_koL9CbvoDQ1v73X9DYyDNkV7uu0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-medical-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white font-semibold">Proses Belajar</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Minimalist top-down shot of a sleek silver laptop, a white medical mask, and a stethoscope on a pristine white desk. Clean, professional medical aesthetic with soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa2hALrwybOxkhbUXsATLDn9FIpN5zDNDrCU9S-G1YFRBKmkHyL1fx-WE7PNx6MEc0hulogO4NDnHu810PefHSWCaw7bRAtaW8tPDoselA-_V9mljbRdSk9q70_e-iV3zAvd6brEpuH6VrYzioR1ZH9bw8ynkGCVSO19G9hplJsCFo1ILMVKtyE14-UFXjyiXoRAzyLXa2a3tvhV4_d5XV2E5U_25oAgBO0j0oXiUjb01ZwQMPYDO9l5c0SwzSv_JXgfb8huaZlX0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-medical-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white font-semibold">Tech for Health</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl aspect-[3/4] md:row-span-2">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An artistic illustration of a compassionate nurse in a modern hospital setting, rendered in a soft minimalist digital art style with vibrant blue and mint green accents. Warm and professional mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3hDveBkgPUAXHbuCebe2tpWzxZ1NSbRrKd345SU5P0FFImWoUlxWHVfg8_cPBY4oVAeXYBkDlciVbKgtVT8MHqzZeXVpzDHV1HRgnl4eZmClgbmbT00_QKe8VPjxyQ9I7TkVFz1BsixY3-oqQfPtaND5FQTqmeO6lVNwMGEuLS2otfEiNwuXxxUqaCdd7QwIcw80yZxKUwVUTSzNJ0JXOrF4UbG9DRcXcSigZyHyxODHXpOUusTya066F-vVGSJ7ZlQgsrM40h6o"/>
+<div class="absolute inset-0 bg-gradient-to-t from-medical-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white font-semibold">Inspirasi Perawat</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of a stack of medical textbooks and a clean notebook with clinical sketches. Bright, airy, and educational aesthetic for a student portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUpgrjuQfT3oMUO3Oj2YkzkieAfivWfp1mW1PUKsTDlxqQSgZ9sgSGK00W10kuoaRvkd9f_Qo31As6TquAiUfoqAcGoR91uoeVxoLM88pOCGH6g81LtdB2GS9mKKcmCt2zXULlWOShlYHOIVBKlOUeBUZBy_JhH2asMdn4_YMnyboWcetZM6PimBAj_9SgK-XHLfjy9wyECp5mHD2on51FUUDi327GHO6SmgB9oCPKKbv81kM0FNCytAKTfd5FRPsxJ3SoQoqZP58"/>
+<div class="absolute inset-0 bg-gradient-to-t from-medical-blue/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white font-semibold">Referensi Belajar</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface-container-low reveal" id="contact">
+<div class="max-w-container-max-width mx-auto px-gutter">
+<div class="bg-white rounded-[3rem] shadow-xl shadow-medical-blue/5 overflow-hidden border border-surface-variant grid grid-cols-1 md:grid-cols-2">
+<div class="p-12 md:p-16 space-y-8 bg-medical-blue text-white relative">
+<span class="material-symbols-outlined absolute -right-12 -bottom-12 text-[15rem] opacity-5">contact_support</span>
+<h2 class="font-display-lg text-headline-md">Mari Terhubung</h2>
+<p class="text-white/80 font-body-lg">Saya sangat terbuka untuk diskusi seputar dunia kesehatan, kolaborasi proyek web, atau sekadar berbagi cerita inspiratif.</p>
+<ul class="space-y-6">
+<li class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-medical-blue transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<span class="font-bold">kaylaa@example.com</span>
+</li>
+<li class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-medical-blue transition-colors">
+<span class="material-symbols-outlined">call</span>
+</div>
+<span class="font-bold">08xxxxxxxxxx</span>
+</li>
+<li class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center group-hover:bg-white group-hover:text-medical-blue transition-colors">
+<span class="material-symbols-outlined">person</span>
+</div>
+<span class="font-bold">@kaylaa_salsabila</span>
+</li>
+</ul>
+</div>
+<div class="p-12 md:p-16 space-y-8 bg-white">
+<form class="space-y-6" onsubmit="event.preventDefault()">
+<div class="space-y-2">
+<label class="text-sm font-bold text-secondary uppercase">Nama Lengkap</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container border-none focus:ring-2 focus:ring-medical-blue outline-none transition-all" placeholder="Masukkan nama Anda" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-secondary uppercase">Email</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container border-none focus:ring-2 focus:ring-medical-blue outline-none transition-all" placeholder="email@contoh.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-secondary uppercase">Pesan</label>
+<textarea class="w-full px-6 py-4 rounded-xl bg-surface-container border-none focus:ring-2 focus:ring-medical-blue outline-none transition-all resize-none" placeholder="Halo Kaylaa, saya tertarik untuk..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-medical-blue text-white rounded-xl font-bold transition-all hover:shadow-lg hover:shadow-medical-blue/30 active:scale-95 flex items-center justify-center gap-2">
+                            Kirim Pesan
+                            <span class="material-symbols-outlined text-sm">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-low border-t border-surface-variant">
+<div class="max-w-container-max-width mx-auto py-16 px-gutter flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="space-y-4 text-center md:text-left">
+<span class="font-display-lg text-headline-md text-tertiary">Kaylaa Salsabila</span>
+<p class="text-on-surface-variant font-body-md opacity-80 max-w-sm">
+                    © 2026 Kaylaa Salsabila. Made with ❤️ using HTML &amp; CSS. Built with Clinical Grace.
+                </p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-semibold" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-semibold" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-semibold" href="#">Accessibility</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-secondary hover:text-medical-blue transition-colors" href="#">
+<span class="material-symbols-outlined">language</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-secondary hover:text-medical-blue transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+</footer>
+<script>
+        // Reveal Animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'shadow-md');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.remove('py-2', 'shadow-md');
+                nav.classList.add('h-20');
+            }
+        });
+    </script>
+</body></html>
